@@ -1,0 +1,141 @@
+{
+  "id": "notebook_leave",
+  "kind": "menu",
+  "title": {
+    "en": "Leave the run?",
+    "fr": "Quitter la partie ?",
+    "es": "¿Dejar la partida?",
+    "tr": "Ayrılıyor musun?"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "leave",
+      "label": {
+        "en": "Leave to the lobby",
+        "fr": "Retour au lobby",
+        "es": "Volver al lobby",
+        "tr": "Lobiye dön"
+      },
+      "slots": [
+        27,
+        28,
+        29,
+        30,
+        36,
+        37,
+        38,
+        39
+      ],
+      "item": "minecraft:oak_door",
+      "model": "minecraft:air",
+      "command": "backrooms leave",
+      "close": true
+    },
+    {
+      "id": "stay",
+      "label": {
+        "en": "Stay",
+        "fr": "Rester",
+        "es": "Quedarse",
+        "tr": "Kal"
+      },
+      "slots": [
+        32,
+        33,
+        34,
+        35,
+        41,
+        42,
+        43,
+        44
+      ],
+      "item": "minecraft:arrow",
+      "model": "minecraft:air",
+      "open": "notebook"
+    }
+  ],
+  "look": {
+    "panel": "notebook",
+    "panel_x": -24,
+    "panel_y": -9,
+    "inventory_label": "shown",
+    "pictures": [
+      {
+        "image": "plate4x2",
+        "x": 7,
+        "y": 71
+      },
+      {
+        "image": "plate4x2",
+        "x": 97,
+        "y": 71
+      }
+    ],
+    "labels": [
+      {
+        "text": {
+          "en": "LEAVE THE RUN?",
+          "fr": "QUITTER LA PARTIE ?",
+          "es": "¿DEJAR LA PARTIDA?",
+          "tr": "AYRILIYOR MUSUN?"
+        },
+        "x": 8,
+        "y": 1,
+        "color": "#E8C547",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Your party goes on without you.",
+          "fr": "Ton groupe continue sans toi.",
+          "es": "Tu grupo sigue sin ti.",
+          "tr": "Partin sensiz devam eder."
+        },
+        "x": 8,
+        "y": 22,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "You go back to the lobby.",
+          "fr": "Tu retournes au lobby.",
+          "es": "Vuelves al lobby.",
+          "tr": "Lobiye dönersin."
+        },
+        "x": 8,
+        "y": 34,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "LEAVE",
+          "fr": "QUITTER",
+          "es": "SALIR",
+          "tr": "AYRIL"
+        },
+        "x": 43,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "STAY",
+          "fr": "RESTER",
+          "es": "QUEDARSE",
+          "tr": "KAL"
+        },
+        "x": 133,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

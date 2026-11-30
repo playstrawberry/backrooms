@@ -1,0 +1,33 @@
+{
+  "lobby": {
+    "name": "backrooms-demo-lobby",
+    "description": "Backrooms Demo 1/2",
+    "generation": 8,
+    "retextures": [],
+    "sounds": ["level4", "gramophone", "level37_still"],
+    "lines": [],
+    "items": ["alarm_clock", "book_oxblood", "book_teal", "notebook", "book_stack", "photo_corridor", "photo_room", "photo_stair", "photo_courtyard", "vase", "dead_plant", "gramophone"],
+    "skins": ["entity/watcher"],
+    "equipment": [],
+    "shaders": [],
+    "sprites": ["hud/hotbar", "hud/hotbar_selection", "hud/hotbar_offhand_left", "hud/hotbar_offhand_right", "container/slot_highlight_back", "container/slot_highlight_front", "tooltip/background", "tooltip/frame", "tooltip/backrooms_supply_background", "tooltip/backrooms_supply_frame", "tooltip/backrooms_tool_background", "tooltip/backrooms_tool_frame", "tooltip/backrooms_keepsake_background", "tooltip/backrooms_keepsake_frame"],
+    "textures": [],
+    "biomes": []
+  },
+  "game": {
+    "name": "backrooms-demo-game",
+    "description": "Backrooms Demo 2/2",
+    "generation": 32,
+    "fonts": true,
+    "retextures": ["yellow_concrete", "yellow_terracotta", "yellow_wool", "quartz_block", "smooth_quartz", "white_concrete", "dark_prismarine", "cyan_concrete", "gray_concrete", "light_gray_terracotta", "smooth_stone", "gray_terracotta", "black_terracotta", "green_terracotta", "lime_concrete", "cyan_terracotta", "blue_terracotta", "light_blue_terracotta", "purple_terracotta", "gray_wool", "white_terracotta", "white_wool", "light_gray_concrete", "brown_concrete", "blue_concrete", "purple_concrete", "pink_terracotta", "pink_concrete", "pink_wool", "terracotta", "magenta_concrete", "orange_concrete", "lime_terracotta", "green_concrete", "magenta_terracotta", "green_wool", "lime_wool", "orange_wool", "magenta_wool", "purple_wool", "blue_wool", "light_blue_wool", "orange_terracotta"],
+    "sounds": ["level0", "level0_edge", "level37", "gramophone_stop", "blinds"],
+    "lines": ["backrooms_demo.l0.blood"],
+    "items": ["juice", "hazmat_jacket", "hazmat_trousers", "hazmat_boots", "creature_body", "creature_head", "creature_arm_a", "creature_arm_b", "creature_leg_a", "creature_leg_b"],
+    "equipment": ["hazmat"],
+    "skins": ["entity/hazmat", "entity/white_screen"],
+    "shaders": [],
+    "sprites": ["hud/food_full_hunger", "hud/food_half_hunger", "hud/food_empty_hunger", "container/slot/helmet", "container/slot/chestplate", "container/slot/leggings", "container/slot/boots", "container/slot/shield", "boss_bar/yellow_background", "boss_bar/yellow_progress", "boss_bar/white_background", "boss_bar/white_progress", "boss_bar/red_background", "boss_bar/red_progress", "boss_bar/green_background", "boss_bar/green_progress", "boss_bar/blue_background", "boss_bar/blue_progress", "boss_bar/purple_background", "boss_bar/purple_progress"],
+    "biomes": ["backrooms:level_188", "backrooms:rooms", "backrooms:clean_water", "backrooms:murky_water"],
+    "textures": ["block/birch_planks", "block/iron_door_top", "block/iron_door_bottom", "block/iron_trapdoor", "block/pearlescent_froglight_top", "block/polished_diorite", "block/birch_trapdoor", "block/light_gray_stained_glass", "block/light_gray_stained_glass_pane_top", "block/gray_stained_glass", "block/gray_stained_glass_pane_top", "block/pale_oak_trapdoor", "block/fletching_table_top", "block/fletching_table_front", "block/fletching_table_side", "block/polished_blackstone", "block/dried_ghast_hydration_0_north", "block/dried_ghast_hydration_0_east", "block/dried_ghast_hydration_0_west", "block/dried_ghast_hydration_0_top", "block/dried_ghast_hydration_0_south", "block/dried_ghast_hydration_0_bottom", "block/dried_ghast_hydration_0_tentacles", "block/short_dry_grass", "gui/container/inventory", "gui/container/generic_54"]
+  }
+}

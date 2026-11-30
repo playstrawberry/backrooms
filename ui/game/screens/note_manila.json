@@ -1,0 +1,197 @@
+{
+  "id": "note_manila",
+  "kind": "menu",
+  "title": {
+    "en": "A note on the table",
+    "fr": "Un mot sur la table",
+    "es": "Una nota sobre la mesa",
+    "tr": "Masadaki not"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "close",
+      "label": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "tr": "Kapat"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "note_paper",
+    "panel_x": -34,
+    "panel_y": -6,
+    "inventory_label": "shown",
+    "labels": [
+      {
+        "text": {
+          "en": "May 3rd, 1990. Day nine, I think.",
+          "fr": "3 mai 1990. Neuvième jour, je crois.",
+          "es": "3 de mayo de 1990. Día nueve, creo.",
+          "tr": "3 Mayıs 1990. Dokuzuncu gün, sanırım."
+        },
+        "x": -10,
+        "y": 3,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "The hum stops here. Somebody",
+          "fr": "Le bourdonnement s'arrête ici. Quelqu'un",
+          "es": "Aquí se acaba el zumbido. Alguien",
+          "tr": "Uğultu burada kesiliyor. Biri"
+        },
+        "x": -10,
+        "y": 14,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "plays a piano, but there is nobody.",
+          "fr": "joue du piano, mais il n'y a personne.",
+          "es": "toca el piano, pero no hay nadie.",
+          "tr": "piyano çalıyor ama kimse yok."
+        },
+        "x": -10,
+        "y": 25,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "I left my key under this paper.",
+          "fr": "J'ai laissé ma clé sous ce papier.",
+          "es": "Dejé mi llave bajo este",
+          "tr": "Anahtarımı bu kağıdın altına"
+        },
+        "x": -10,
+        "y": 36,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "I can't carry it anymore.",
+          "fr": "Je ne peux plus la porter.",
+          "es": "papel. Ya no puedo llevarla.",
+          "tr": "bıraktım. Artık taşıyamıyorum."
+        },
+        "x": -10,
+        "y": 47,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "My room is behind the iron door",
+          "fr": "Ma pièce est derrière la porte",
+          "es": "Mi cuarto está tras la puerta de",
+          "tr": "Odam oradaki demir kapının"
+        },
+        "x": -10,
+        "y": 58,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "out there. This key opens it.",
+          "fr": "de fer, là-bas. Cette clé l'ouvre.",
+          "es": "hierro de allá. Esta llave la abre.",
+          "tr": "ardında. Bu anahtar onu açar."
+        },
+        "x": -10,
+        "y": 69,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "If you find this,",
+          "fr": "Si tu trouves ce mot, ne",
+          "es": "Si encuentras esto, no",
+          "tr": "Bunu bulursan"
+        },
+        "x": -10,
+        "y": 80,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "don't trust the walls.",
+          "fr": "fais pas confiance aux murs.",
+          "es": "te fíes de las paredes.",
+          "tr": "duvarlara güvenme."
+        },
+        "x": -10,
+        "y": 91,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

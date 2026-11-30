@@ -1,0 +1,161 @@
+{
+  "id": "note_notice",
+  "kind": "menu",
+  "title": {
+    "en": "The survey's notice",
+    "fr": "L'avis de l'expédition",
+    "es": "El aviso de la expedición",
+    "tr": "Keşif ekibinin duyurusu"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "close",
+      "label": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "tr": "Kapat"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "note_pinned",
+    "panel_x": -34,
+    "panel_y": -6,
+    "inventory_label": "shown",
+    "labels": [
+      {
+        "text": {
+          "en": "Stay out of the open",
+          "fr": "Ne reste pas à découvert",
+          "es": "No te quedes al descubierto",
+          "tr": "Müzik çalarken"
+        },
+        "x": -10,
+        "y": 3,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "when the music plays.",
+          "fr": "quand la musique joue.",
+          "es": "cuando suene la música.",
+          "tr": "açıkta kalma."
+        },
+        "x": -10,
+        "y": 14,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "A lit window sees you.",
+          "fr": "Une fenêtre éclairée te",
+          "es": "Una ventana iluminada te ve.",
+          "tr": "Işığı yanan bir pencere seni"
+        },
+        "x": -10,
+        "y": 25,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Glass hides nothing.",
+          "fr": "voit. Le verre ne cache rien.",
+          "es": "El cristal no oculta nada.",
+          "tr": "görür. Cam hiçbir şeyi saklamaz."
+        },
+        "x": -10,
+        "y": 36,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Do not touch what",
+          "fr": "Ne touche pas à ce qui",
+          "es": "No toques lo que",
+          "tr": "Masaların üstünde"
+        },
+        "x": -10,
+        "y": 47,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "stands on the tables.",
+          "fr": "est posé sur les tables.",
+          "es": "hay sobre las mesas.",
+          "tr": "duranlara dokunma."
+        },
+        "x": -10,
+        "y": 58,
+        "color": "#2E2C29",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

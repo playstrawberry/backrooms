@@ -1,0 +1,177 @@
+{
+  "id": "notebook",
+  "kind": "menu",
+  "title": {
+    "en": "Field notebook",
+    "fr": "Carnet de terrain",
+    "es": "Cuaderno de campo",
+    "tr": "Saha defteri"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "open_command": "notebook",
+  "open_key": "advancements",
+  "buttons": [
+    {
+      "id": "notes",
+      "label": {
+        "en": "Read the notes again",
+        "fr": "Relire les notes",
+        "es": "Volver a leer las notas",
+        "tr": "Notları yeniden oku"
+      },
+      "slots": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air",
+      "command": "backrooms notes"
+    },
+    {
+      "id": "leave",
+      "label": {
+        "en": "Leave to the lobby",
+        "fr": "Retour au lobby",
+        "es": "Volver al lobby",
+        "tr": "Lobiye dön"
+      },
+      "slots": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:oak_door",
+      "model": "minecraft:air",
+      "open": "notebook_leave"
+    }
+  ],
+  "look": {
+    "panel": "notebook",
+    "panel_x": -24,
+    "panel_y": -9,
+    "inventory_label": "shown",
+    "pictures": [
+      {
+        "image": "plate4",
+        "x": 7,
+        "y": 107
+      },
+      {
+        "image": "plate4",
+        "x": 97,
+        "y": 107
+      }
+    ],
+    "labels": [
+      {
+        "text": {
+          "en": "FIELD NOTEBOOK",
+          "fr": "CARNET DE TERRAIN",
+          "es": "CUADERNO DE CAMPO",
+          "tr": "SAHA DEFTERİ"
+        },
+        "x": 8,
+        "y": 1,
+        "color": "#E8C547",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "THE PARTY",
+          "fr": "LE GROUPE",
+          "es": "EL GRUPO",
+          "tr": "PARTİ"
+        },
+        "x": 8,
+        "y": 18,
+        "color": "#C9AE4A",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_stop}",
+        "x": 168,
+        "y": 18,
+        "align": "right",
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_member_1}",
+        "x": 12,
+        "y": 30,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_member_2}",
+        "x": 12,
+        "y": 42,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_member_3}",
+        "x": 12,
+        "y": 54,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_member_4}",
+        "x": 12,
+        "y": 66,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "NOTES",
+          "fr": "NOTES",
+          "es": "NOTAS",
+          "tr": "NOTLAR"
+        },
+        "x": 8,
+        "y": 80,
+        "color": "#C9AE4A",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:nb_notes}",
+        "x": 12,
+        "y": 92,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "READ NOTES",
+          "fr": "RELIRE",
+          "es": "LEER NOTAS",
+          "tr": "NOTLARI OKU"
+        },
+        "x": 43,
+        "y": 110,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "LEAVE",
+          "fr": "QUITTER",
+          "es": "SALIR",
+          "tr": "AYRIL"
+        },
+        "x": 133,
+        "y": 110,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

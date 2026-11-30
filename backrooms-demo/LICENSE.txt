@@ -1,0 +1,95 @@
+BACKROOMS PLAY STRAWBERRY LICENSE
+
+Copyright © 2026 Strawberry Interactive LLC. All rights reserved except as
+expressly granted below.
+
+1. Scope
+
+Strawberry Interactive LLC, a Wyoming limited liability company (the
+“Licensor”), offers this license for the Backrooms game materials that it
+makes available in an authorized public release under this license. The
+“Materials” are the portions the Licensor owns or is authorized to license,
+including the game's source and compiled code, lobby and configuration
+files, maps and world-generation materials, sounds, music, textures, models,
+user interface artwork, and resource packs. Copies, excerpts, and modified
+versions remain subject to this license to the extent they contain or adapt
+the Materials.
+
+A “Play Strawberry Server” is a Minecraft server provisioned and hosted
+through the Play Strawberry hosting service, including a developer server
+provided through that service. A server hosted separately does not qualify
+merely because it can run the same software or connect to a Play Strawberry
+Server.
+
+2. License grant
+
+If you receive the Materials from an authorized public release or through a
+permitted delivery under Section 3, the Licensor grants you a nonexclusive,
+royalty-free license to do the following, subject to this license and the
+applicable Play Strawberry terms:
+
+(a) Download and inspect the Materials for study and to learn how to build
+for Play Strawberry.
+
+(b) Copy, configure, modify, and compile the Materials for use on Play
+Strawberry Servers that you are authorized to operate or develop for. You
+may edit, build, and run unit tests or validate assets on your own computer
+for that purpose, provided you do not run or serve the game on a server
+outside Play Strawberry.
+
+(c) Install, run, perform, and display the game and its Materials on Play
+Strawberry Servers. You may deliver the resource packs and other assets
+needed for play to players through the ordinary operation of those servers.
+Players receiving them may use them to play on those servers, including
+ordinary temporary storage by their Minecraft clients.
+
+3. Sharing and notices
+
+You may share copies privately with people working with you on a Play
+Strawberry Server for the purposes in Section 2, provided they receive this
+license, retain applicable notices, and agree to the same limits. Identify
+any changes you made in copies you share with them. No part of this license
+requires you to publish your changes.
+
+Keep applicable copyright and license notices in the Materials you copy.
+Except for the sharing and delivery expressly permitted here, do not
+redistribute the Materials or make them available as a separate download,
+asset library, or product, and do not sublicense them. Rights provided
+independently under the terms of a repository host, including functionality
+for viewing or forking within that host, remain subject to those terms.
+Repository access does not grant permission to deploy the game outside Play
+Strawberry.
+
+4. Reserved rights and third-party materials
+
+All rights not expressly granted are reserved. This is a proprietary license.
+It does not grant an open-source license or transfer ownership of any part
+of the Materials. It grants no permission to use the Materials, in whole or
+in part or as modified, in a game or on a server outside Play Strawberry,
+except for the limited study and development activities described above.
+
+Third-party materials, including separately licensed dependencies and
+assets, remain subject to their own notices and licenses. This license does
+not grant rights in Minecraft, other third-party works, or trademarks
+belonging to the Licensor or anyone else. You remain responsible for
+complying with the applicable Minecraft terms and usage guidelines. Nothing
+here restricts rights that applicable law gives you independently of this
+license, including fair use.
+
+5. Termination and warranties
+
+Your permissions under this license end automatically if you materially
+breach its conditions. You must then stop the activities that this license
+permitted and remove the Materials from servers you control. Independently
+granted rights are unaffected.
+
+To the extent permitted by applicable law, the Materials are provided “as
+is,” without express or implied warranties, including implied warranties of
+merchantability, fitness for a particular purpose, or noninfringement.
+Nothing here excludes a warranty or remedy that applicable law makes
+mandatory.
+
+6. Governing law
+
+This license is governed by the laws of the State of Wyoming and applicable
+federal law of the United States, subject to any mandatory law that applies.

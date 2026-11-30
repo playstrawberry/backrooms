@@ -1,0 +1,222 @@
+{
+  "id": "travel",
+  "kind": "menu",
+  "title": {
+    "en": "Backrooms - Levels",
+    "fr": "Backrooms - Niveaux",
+    "es": "Backrooms - Niveles",
+    "tr": "Backrooms - Seviyeler"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "l0",
+      "label": "Level 0",
+      "tooltip": {
+        "en": "Click to travel",
+        "fr": "Clique pour voyager",
+        "es": "Haz clic para viajar",
+        "tr": "Gitmek için tıkla"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "item": "minecraft:yellow_concrete",
+      "model": "minecraft:air",
+      "command": "backrooms level0",
+      "close": true
+    },
+    {
+      "id": "l37",
+      "label": "Level 37",
+      "tooltip": {
+        "en": "Click to travel",
+        "fr": "Clique pour voyager",
+        "es": "Haz clic para viajar",
+        "tr": "Gitmek için tıkla"
+      },
+      "slots": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "item": "minecraft:yellow_concrete",
+      "model": "minecraft:air",
+      "command": "backrooms level37",
+      "close": true
+    },
+    {
+      "id": "l4",
+      "label": "Level 4",
+      "tooltip": {
+        "en": "Click to travel",
+        "fr": "Clique pour voyager",
+        "es": "Haz clic para viajar",
+        "tr": "Gitmek için tıkla"
+      },
+      "slots": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "item": "minecraft:yellow_concrete",
+      "model": "minecraft:air",
+      "command": "backrooms level4",
+      "close": true
+    },
+    {
+      "id": "exit",
+      "label": {
+        "en": "Return to reality",
+        "fr": "Retour à la réalité",
+        "es": "Volver a la realidad",
+        "tr": "Gerçekliğe dön"
+      },
+      "tooltip": {
+        "en": "Click to leave the Backrooms",
+        "fr": "Clique pour quitter les Backrooms",
+        "es": "Haz clic para salir de los Backrooms",
+        "tr": "Backrooms'tan çıkmak için tıkla"
+      },
+      "slots": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "item": "minecraft:oak_door",
+      "model": "minecraft:air",
+      "command": "backrooms exit",
+      "close": true
+    }
+  ],
+  "look": {
+    "panel": "window",
+    "panel_x": -16,
+    "panel_y": -9,
+    "inventory_label": "shown",
+    "pictures": [
+      {
+        "image": "plate9",
+        "x": 7,
+        "y": 17
+      },
+      {
+        "image": "plate9",
+        "x": 7,
+        "y": 35
+      },
+      {
+        "image": "plate9",
+        "x": 7,
+        "y": 53
+      },
+      {
+        "image": "plate9",
+        "x": 7,
+        "y": 89
+      }
+    ],
+    "labels": [
+      {
+        "text": {
+          "en": "LEVELS",
+          "fr": "NIVEAUX",
+          "es": "NIVELES",
+          "tr": "SEVİYELER"
+        },
+        "x": 8,
+        "y": 1,
+        "color": "#E8C547",
+        "sheet": "letters"
+      },
+      {
+        "text": "LEVEL 0",
+        "x": 14,
+        "y": 20,
+        "align": "left",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:lock_l0}",
+        "x": 162,
+        "y": 20,
+        "align": "right",
+        "color": "#8C8C8C",
+        "sheet": "letters"
+      },
+      {
+        "text": "LEVEL 37",
+        "x": 14,
+        "y": 38,
+        "align": "left",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:lock_l37}",
+        "x": 162,
+        "y": 38,
+        "align": "right",
+        "color": "#8C8C8C",
+        "sheet": "letters"
+      },
+      {
+        "text": "LEVEL 4",
+        "x": 14,
+        "y": 56,
+        "align": "left",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:lock_l4}",
+        "x": 162,
+        "y": 56,
+        "align": "right",
+        "color": "#8C8C8C",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "RETURN TO REALITY",
+          "fr": "RETOUR À LA RÉALITÉ",
+          "es": "VOLVER A LA REALIDAD",
+          "tr": "GERÇEKLİĞE DÖN"
+        },
+        "x": 88,
+        "y": 92,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

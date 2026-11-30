@@ -1,0 +1,17 @@
+# Backrooms: the game script and what it is built from, in one Cargo workspace. One clone builds; README.md has the
+# commands.
+
+[workspace]
+resolver = "3"
+members = ["backrooms-demo", "libs/*"]
+
+# The public Play Strawberry crates, from the registry named in .cargo/config.toml.
+[workspace.dependencies]
+# The script SDK.
+strawberry-plugin-api = { version = "=0.2.4", registry = "strawberry" }
+# The Creator Kit: the general building blocks the scripts run on.
+creator-kit = { version = "=0.1.1", registry = "strawberry" }
+# The calls of the market's custom-models script: the survey kit and the creature.
+custom-models-api = { version = "=0.1.1", registry = "strawberry" }
+# The pack tool: the game's tests build the pack with it.
+pack-convert = { version = "=0.1.2", registry = "strawberry" }

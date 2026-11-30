@@ -1,0 +1,149 @@
+{
+  "id": "note_page_5",
+  "kind": "menu",
+  "title": {
+    "en": "A page of the survey's log",
+    "fr": "Une page du journal",
+    "es": "Una página del diario",
+    "tr": "Keşif günlüğünden bir sayfa"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "close",
+      "label": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "tr": "Kapat"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "note_paper",
+    "panel_x": -34,
+    "panel_y": -6,
+    "inventory_label": "shown",
+    "labels": [
+      {
+        "text": {
+          "en": "The signs run off the old",
+          "fr": "Les panneaux dépendent du vieux",
+          "es": "Los letreros dependen del viejo",
+          "tr": "Tabelalar fotokopi odasındaki"
+        },
+        "x": -10,
+        "y": 3,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "panel in the copy room.",
+          "fr": "tableau de la salle des copieurs.",
+          "es": "cuadro del cuarto de copias.",
+          "tr": "eski panodan beslenir."
+        },
+        "x": -10,
+        "y": 14,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Every department's clock",
+          "fr": "Les horloges des services se",
+          "es": "El reloj de cada departamento",
+          "tr": "Her birimin saati elektrik"
+        },
+        "x": -10,
+        "y": 25,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "stopped when the power went.",
+          "fr": "sont arrêtées avec le courant. Ne",
+          "es": "se paró con la luz. Creed",
+          "tr": "gidince durdu. Yalnızca"
+        },
+        "x": -10,
+        "y": 36,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Trust only the circled one.",
+          "fr": "croyez que celle qui est entourée.",
+          "es": "solo en el que está rodeado.",
+          "tr": "daire içine alınana güvenin."
+        },
+        "x": -10,
+        "y": 47,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

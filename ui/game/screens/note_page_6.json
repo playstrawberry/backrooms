@@ -1,0 +1,125 @@
+{
+  "id": "note_page_6",
+  "kind": "menu",
+  "title": {
+    "en": "A page of the survey's log",
+    "fr": "Une page du journal",
+    "es": "Una página del diario",
+    "tr": "Keşif günlüğünden bir sayfa"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "close",
+      "label": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "tr": "Kapat"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "note_paper",
+    "panel_x": -34,
+    "panel_y": -6,
+    "inventory_label": "shown",
+    "labels": [
+      {
+        "text": {
+          "en": "One window is too big to paint.",
+          "fr": "Une fenêtre est trop grande pour être",
+          "es": "Hay una ventana demasiado grande",
+          "tr": "Bir pencere boyanamayacak kadar"
+        },
+        "x": -10,
+        "y": 3,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Under black cloth the city does",
+          "fr": "peinte. Sous la toile noire, la ville ne",
+          "es": "para pintarla. Bajo tela negra la",
+          "tr": "büyük. Siyah kumaşın altında şehir"
+        },
+        "x": -10,
+        "y": 14,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "not see you. Take one each.",
+          "fr": "vous voit pas. Prenez-en un chacun.",
+          "es": "ciudad no os ve. Coged uno cada uno.",
+          "tr": "sizi görmez. Herkes birer tane alsın."
+        },
+        "x": -10,
+        "y": 25,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

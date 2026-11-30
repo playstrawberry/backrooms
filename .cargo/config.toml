@@ -1,0 +1,4 @@
+# The Play Strawberry crate registry: the script SDK and the library `sp-lang` come from here. It needs no account and
+# no key. Read and accept the SDK licence first: https://playstrawberry.net/docs/get-started/get-the-sdk
+[registries.strawberry]
+index = "sparse+https://sdk.playstrawberry.net/index/"

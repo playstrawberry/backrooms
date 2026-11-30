@@ -1,0 +1,22 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "downfall": 0.9,
+  "attributes": {
+    "minecraft:audio/background_music": {},
+    "minecraft:audio/music_volume": 0.0,
+    "minecraft:visual/sky_color": "#78a7ff",
+    "minecraft:visual/water_fog_color": "#232317",
+    "minecraft:visual/water_fog_end_distance": {"argument": 0.85, "modifier": "multiply"}
+  },
+  "effects": {
+    "water_color": "#617b64",
+    "dry_foliage_color": "#7b5334",
+    "foliage_color": "#6a7039",
+    "grass_color_modifier": "swamp"
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

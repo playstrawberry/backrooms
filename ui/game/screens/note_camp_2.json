@@ -1,0 +1,125 @@
+{
+  "id": "note_camp_2",
+  "kind": "menu",
+  "title": {
+    "en": "A note on the wall",
+    "fr": "Une note au mur",
+    "es": "Una nota en la pared",
+    "tr": "Duvardaki not"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "close",
+      "label": {
+        "en": "Close",
+        "fr": "Fermer",
+        "es": "Cerrar",
+        "tr": "Kapat"
+      },
+      "slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "item": "minecraft:paper",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "note_pinned",
+    "panel_x": -34,
+    "panel_y": -6,
+    "inventory_label": "shown",
+    "labels": [
+      {
+        "text": {
+          "en": "Upstairs, east side: one",
+          "fr": "En haut, côté est : une fenêtre",
+          "es": "Arriba, lado este: una ventana es",
+          "tr": "Yukarıda, doğu tarafında: bir"
+        },
+        "x": -10,
+        "y": 3,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "window is too big to paint.",
+          "fr": "est trop grande pour être peinte.",
+          "es": "demasiado grande para pintarla.",
+          "tr": "pencere boyanamayacak kadar"
+        },
+        "x": -10,
+        "y": 14,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Pull the blinds and run.",
+          "fr": "Baissez les stores et courez.",
+          "es": "Bajad las persianas y corred.",
+          "tr": "büyük. Panjurları indirin ve koşun."
+        },
+        "x": -10,
+        "y": 25,
+        "color": "#4F4B44",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+Use the built-in image generation tool exactly ONCE to make the one image described below. Then copy the generated file into the current directory as sheet-188.png. Do not call image generation a second time for any reason, not even if the result has a flaw: keep it and say in one line what the flaw is. Do not write any code or any other file.
+
+THE IMAGE
+
+A square texture sheet for a 3D game: an exact 4 x 4 grid of 16 equal square tiles, edge to edge. No gaps, no gutters, no borders, no frame, no labels, no letters or numbers anywhere.
+
+Every tile is a realistic photographic swatch of ONE material, seen exactly straight on, filling its whole square. Each tile shows one square metre of that surface. Light is flat, even and soft: no perspective, no cast shadow, no vignette, no glare, no highlight, no gradient across the tile. The surface is one single piece: no joints, no seams, no grout lines, no edges, no panel lines, no pattern of tiles or slabs. Each tile repeats seamlessly at its own edges.
+
+The look: an empty modern city at three in the morning, liminal and quiet. Everything is clean, new and too even. No grime, no stains, no cracks, no moss, no rust, no dirt, no litter, no wear. Pale, muted colours.
+
+The tiles, row by row, left to right:
+
+Row 1
+1. Smooth pale grey cast concrete, very faint formwork marks, tiny pores, about #C5C1B9.
+2. Smooth pale precast concrete, finer and more even than tile 1, about #C2BEB6.
+3. Pale dressed limestone, fine even tooling, about #B0AAA1.
+4. Pale grey granite, fine even grain of small grey, white and dark specks, about #A8A6A2.
+
+Row 2
+5. White matte painted plaster wall, almost flat, about #E9E9E5.
+6. Pale grey-green speckled vinyl floor, small even flecks, about #CDCFC6.
+7. White mineral-fibre acoustic ceiling tile surface, fine fissures and pinholes, about #EBEBE8.
+8. Pale brushed stainless steel, fine horizontal brushing, dull, about #9C9EA0.
+
+Row 3
+9. Smooth dark grey asphalt road surface, fine even aggregate, about #505052.
+10. The same asphalt as tile 9 with its own grain, just as even, about #505052.
+11. Pale smooth concrete paving slab surface, fine even aggregate, about #B1ADA5.
+12. Pale smooth natural stone flag surface, sandstone-like, very even, about #BCB7AE.
+
+Row 4
+13. Short even mown lawn seen from straight above, dense fine grass, muted green, about #727B5E.
+14. The same lawn as tile 13, mown in the other direction so the blades lie the other way, about #727B5E.
+15. Fine dark raked garden soil seen from straight above, even, small crumbs, about #60564C.
+16. Smooth pale cast concrete like tile 1 but a touch warmer, very faint formwork marks, about #C7C2B8.

@@ -1,0 +1,19 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0.0,
+  "attributes": {
+    "minecraft:audio/background_music": {},
+    "minecraft:audio/music_volume": 0.0,
+    "minecraft:visual/sky_color": "#0f0303",
+    "minecraft:visual/fog_color": "#1c0606",
+    "minecraft:visual/sky_light_color": "#ff473d"
+  },
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": [],
+  "features": []
+}

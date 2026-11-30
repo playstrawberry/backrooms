@@ -1,0 +1,152 @@
+{
+  "id": "party_choice",
+  "kind": "menu",
+  "title": {
+    "en": "You Fell Into the Backrooms",
+    "fr": "Tu es tombé dans les Backrooms",
+    "es": "Caíste en los Backrooms",
+    "tr": "Backrooms'a Düştün"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "yes",
+      "label": {
+        "en": "Invite Partners",
+        "fr": "Inviter les partenaires",
+        "es": "Invitar a los compañeros",
+        "tr": "Partnerlerini Davet Et"
+      },
+      "tooltip": {
+        "en": "Partners who accept join the same run.",
+        "fr": "Les partenaires qui acceptent rejoignent la même partie.",
+        "es": "Los compañeros que acepten se unen a la misma partida.",
+        "tr": "Kabul eden partnerler aynı oturuma katılır."
+      },
+      "slots": [
+        27,
+        28,
+        29,
+        30,
+        36,
+        37,
+        38,
+        39
+      ],
+      "item": "minecraft:player_head",
+      "model": "minecraft:air"
+    },
+    {
+      "id": "no",
+      "label": {
+        "en": "Enter Alone",
+        "fr": "Entrer seul",
+        "es": "Entrar solo",
+        "tr": "Tek Başıma Gir"
+      },
+      "tooltip": {
+        "en": "Enter the Backrooms alone.",
+        "fr": "Entre seul dans les Backrooms.",
+        "es": "Entra solo en los Backrooms.",
+        "tr": "Backrooms'a tek başına gir."
+      },
+      "slots": [
+        32,
+        33,
+        34,
+        35,
+        41,
+        42,
+        43,
+        44
+      ],
+      "item": "minecraft:arrow",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "window",
+    "panel_x": -16,
+    "panel_y": -9,
+    "inventory_label": "shown",
+    "pictures": [
+      {
+        "image": "plate4x2",
+        "x": 7,
+        "y": 71
+      },
+      {
+        "image": "plate4x2",
+        "x": 97,
+        "y": 71
+      }
+    ],
+    "labels": [
+      {
+        "text": "BACKROOMS",
+        "x": 8,
+        "y": 1,
+        "color": "#E8C547",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "You fell into the Backrooms.",
+          "fr": "Tu es tombé dans les Backrooms.",
+          "es": "Caíste en los Backrooms.",
+          "tr": "Backrooms'a düştün."
+        },
+        "x": 8,
+        "y": 22,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Should your partners come?",
+          "fr": "Tes partenaires viennent-ils ?",
+          "es": "¿Vienen tus compañeros?",
+          "tr": "Partnerlerin de gelsin mi?"
+        },
+        "x": 8,
+        "y": 34,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:partners}",
+        "x": 12,
+        "y": 50,
+        "color": "#FFFFFF",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "INVITE",
+          "fr": "INVITER",
+          "es": "INVITAR",
+          "tr": "DAVET ET"
+        },
+        "x": 43,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "ALONE",
+          "fr": "SEUL",
+          "es": "SOLO",
+          "tr": "TEK BAŞIMA"
+        },
+        "x": 133,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      }
+    ]
+  }
+}

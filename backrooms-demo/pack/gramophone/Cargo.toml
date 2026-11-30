@@ -1,0 +1,20 @@
+# Level 188's gramophone: draws its tune, the tune's wind-down and the blinds' rattle, and writes them
+# as Ogg Vorbis into ../sounds/. A project of its own, outside the game's workspace: the game never
+# builds it. README.md says how to run it.
+[package]
+name = "gramophone-sounds"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Its own workspace, so the game's workspace above leaves it alone.
+[workspace]
+
+[dependencies]
+# Ogg Vorbis encoding and decoding over libvorbis (aoTuV) and libogg, built from source by the crate
+# (BSD-3-Clause, as are its two sys crates). Without the default `stream-serial-rng` feature the stream
+# serial is ours, so the same input gives the same bytes.
+vorbis_rs = { version = "=0.5.6", default-features = false }
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,35 @@
+Use the built-in image generation tool exactly ONCE to make the one image described below. Then copy the generated file into the current directory as sheet-office.png. Do not call image generation a second time for any reason, not even if the result has a flaw: keep it and say in one line what the flaw is. Do not write any code or any other file.
+
+THE IMAGE
+
+A square texture sheet for a 3D game: an exact 4 x 4 grid of 16 equal square tiles, edge to edge. No gaps, no gutters, no borders, no frame, no labels. No letters, numbers, words, logos or brands anywhere.
+
+Every tile is realistic and photographic, seen exactly straight on, and fills its whole square. Light is flat, even and soft: no perspective, no cast shadow, no vignette, no glare. A tile marked MATERIAL shows one square metre of one single piece of surface: no joints, no seams, no grout lines, no edges, no panel lines, no pattern of tiles; it repeats seamlessly at its own edges. Where a tile says "magenta", that area is flat pure magenta #FF00FF, one exact colour.
+
+The look: an ordinary 1990s office building left empty; quiet, liminal, a little used but never dirty. Muted colours.
+
+The tiles, row by row, left to right:
+
+Row 1
+1. MATERIAL. Low-pile loop office carpet seen from straight above, muted grey-beige, fine even loops with a faint direction, about #958F84.
+2. MATERIAL. Beige matte painted office wall, faint roller texture, about #B8AE98.
+3. MATERIAL. Off-white mineral-fibre acoustic ceiling tile surface, fine fissures and pinholes, slightly grey, about #C8C6BC.
+4. MATERIAL. White painted aluminium, smooth, faintly satin, about #D6D3C8.
+
+Row 2
+5. MATERIAL. Window glass painted over with black paint by brush: visible brush strokes, a few thin streaks where it is thinner, about #2A2C2E.
+6. A square ceiling light panel seen from straight below, switched on: a white prismatic diffuser glowing evenly, filling the tile, inside a thin white metal frame along the tile's edges.
+7. The same light panel as tile 6, switched off: the diffuser dull light grey, the same frame.
+8. MATERIAL. Brown wood-grain laminate table top, grain running left to right, satin, about #996C45.
+
+Row 3
+9. On magenta: one sheet of white lined paper, a little smaller than the tile and a little askew, held by a small red pin at its top, a few lines of illegible pencil scribble that read as handwriting but say nothing.
+10. On magenta: the front of a drink vending machine standing upright, exactly twice as tall as it is wide, centred, filling the tile's height, with magenta on its left and right: dark grey metal body, a tall glass window showing rows of plain unlabelled bottles and cans, a small coin panel at its right, a dark pickup flap at its foot. No words, no logos.
+11. MATERIAL. Galvanised sheet steel of an air duct, dull grey, faint spangle pattern, about #6E6F70.
+12. A square steel floor grille seen from straight above, filling the tile: a flat steel frame along the edges, thin parallel steel slats running left to right with dark gaps between them, a small screw in each corner. Dull grey steel.
+
+Row 4
+13. MATERIAL. A darker low-pile loop office carpet, blue-grey, about #6E7276.
+14. MATERIAL. A warmer, slightly yellower beige matte painted office wall, about #C2B48E.
+15. MATERIAL. A greyer mineral-fibre acoustic ceiling tile surface, about #A9A79F.
+16. MATERIAL. A darker walnut wood-grain laminate, grain running left to right, about #6E4A30.

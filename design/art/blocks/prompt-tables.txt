@@ -1,0 +1,19 @@
+Use the built-in image generation tool exactly ONCE to make the one image described below. Then copy the generated file into the current directory as sheet-tables.png. Do not call image generation a second time for any reason, not even if the result has a flaw: keep it and say in one line what the flaw is. Do not write any code or any other file.
+
+THE IMAGE
+
+A square texture sheet for a 3D game: an exact 2 x 2 grid of 4 equal square tiles, edge to edge. No gaps, no gutters, no borders, no frame, no labels. No letters, numbers, words, logos or brands anywhere.
+
+Every tile is a realistic photographic swatch of ONE table-top surface, seen exactly straight down from above, filling its whole square. Each tile shows a piece of table top about one metre square. Light is flat, even and soft: no perspective, no cast shadow, no vignette, no glare, no reflection, no highlight, no gradient across the tile. The surface is one single piece: no joints, no seams, no planks, no boards, no edges, no panel lines. The grain is fine, straight and very even, the same density everywhere, with no knots, no cathedral arches, no large figure, no dark streaks and no blotches, so that the tile can repeat many times side by side without the repetition being seen. Each tile repeats seamlessly at its own edges.
+
+The look: an ordinary 1990s office building left empty; quiet, liminal, a little used but never dirty. Muted, realistic colours. Nothing stands on the tables: no objects, no papers, no stains, no scratches, no rings.
+
+The tiles, row by row, left to right:
+
+Row 1
+1. A canteen table top of wood-look laminate: warm medium oak, the fine grain running straight from left to right, satin, about #A47A50.
+2. The same kind of laminate in a paler maple, the fine grain running straight from left to right, satin, about #C29C70.
+
+Row 2
+3. An office desk top of plain warm light grey laminate with a very fine, even speckle, matte, about #C9C4B9.
+4. A conference table top of dark walnut veneer, the fine grain running straight from left to right, satin, about #6A4A34.

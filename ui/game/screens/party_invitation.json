@@ -1,0 +1,157 @@
+{
+  "id": "party_invitation",
+  "kind": "menu",
+  "title": {
+    "en": "Backrooms Invitation",
+    "fr": "Invitation aux Backrooms",
+    "es": "Invitación a los Backrooms",
+    "tr": "Backrooms Daveti"
+  },
+  "rows": 6,
+  "tooltips": false,
+  "buttons": [
+    {
+      "id": "yes",
+      "label": {
+        "en": "Go Together",
+        "fr": "Y aller ensemble",
+        "es": "Ir juntos",
+        "tr": "Birlikte Git"
+      },
+      "tooltip": {
+        "en": "Join the same Backrooms run.",
+        "fr": "Rejoins la même partie des Backrooms.",
+        "es": "Únete a la misma partida de los Backrooms.",
+        "tr": "Aynı Backrooms oturumuna katıl."
+      },
+      "slots": [
+        27,
+        28,
+        29,
+        30,
+        36,
+        37,
+        38,
+        39
+      ],
+      "item": "minecraft:player_head",
+      "model": "minecraft:air"
+    },
+    {
+      "id": "no",
+      "label": {
+        "en": "Decline",
+        "fr": "Refuser",
+        "es": "Rechazar",
+        "tr": "Reddet"
+      },
+      "tooltip": {
+        "en": "Decline this invitation.",
+        "fr": "Refuse cette invitation.",
+        "es": "Rechaza esta invitación.",
+        "tr": "Bu daveti reddet."
+      },
+      "slots": [
+        32,
+        33,
+        34,
+        35,
+        41,
+        42,
+        43,
+        44
+      ],
+      "item": "minecraft:barrier",
+      "model": "minecraft:air"
+    }
+  ],
+  "look": {
+    "panel": "window",
+    "panel_x": -16,
+    "panel_y": -9,
+    "inventory_label": "shown",
+    "pictures": [
+      {
+        "image": "plate4x2",
+        "x": 7,
+        "y": 71
+      },
+      {
+        "image": "plate4x2",
+        "x": 97,
+        "y": 71
+      }
+    ],
+    "labels": [
+      {
+        "text": {
+          "en": "INVITATION",
+          "fr": "INVITATION",
+          "es": "INVITACIÓN",
+          "tr": "DAVET"
+        },
+        "x": 8,
+        "y": 1,
+        "color": "#E8C547",
+        "sheet": "letters"
+      },
+      {
+        "text": "{backrooms-demo:inviter}",
+        "x": 8,
+        "y": 22,
+        "color": "#FFFFFF",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "fell into the Backrooms.",
+          "fr": "est tombé dans les Backrooms.",
+          "es": "cayó en los Backrooms.",
+          "tr": "Backrooms'a düştü."
+        },
+        "x": 8,
+        "y": 34,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "Join the same run?",
+          "fr": "Rejoindre la même partie ?",
+          "es": "¿Te unes a la misma partida?",
+          "tr": "Aynı oturuma katılır mısın?"
+        },
+        "x": 8,
+        "y": 46,
+        "color": "#D9D9D9",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "GO TOGETHER",
+          "fr": "Y ALLER",
+          "es": "IR JUNTOS",
+          "tr": "BİRLİKTE GİT"
+        },
+        "x": 43,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      },
+      {
+        "text": {
+          "en": "DECLINE",
+          "fr": "REFUSER",
+          "es": "RECHAZAR",
+          "tr": "REDDET"
+        },
+        "x": 133,
+        "y": 82,
+        "align": "center",
+        "color": "#E6DFC8",
+        "sheet": "letters"
+      }
+    ]
+  }
+}
